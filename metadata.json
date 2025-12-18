@@ -1,0 +1,5 @@
+{
+  "name": "ThumbForge",
+  "description": "High-quality AI YouTube thumbnail generator powered by Gemini 3 Pro (Nano Banana Pro).",
+  "requestFramePermissions": []
+}
